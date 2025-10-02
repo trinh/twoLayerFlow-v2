@@ -1,4 +1,5 @@
-%clear
+clear
+close all
 
 %script to genrate complex planes for the free surfaces x(s) y(s)
 
@@ -44,7 +45,9 @@ path = [-5 + 1i*offeps, ...
 
 myfunc = @(t, W) get_ode_chi(t, W, param, data);
 [Svec, chi] = get_ode_line(path, 0, myfunc);    
- plot3(real(Svec),imag(Svec),real(chi))
+
+plot3(real(Svec),imag(Svec),real(chi));
+shg
 
 % Re-construct the W vector
 % Construct W vector

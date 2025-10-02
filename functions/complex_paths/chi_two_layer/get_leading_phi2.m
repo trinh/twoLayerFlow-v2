@@ -3,7 +3,7 @@ function [out] = get_leading_phi2(points,param,data)
 %Code for getting the phi2'/U_underbar at leading order in teh complex
 
 %Input
-%points     sacler/vector/matrix of points we wish to calculate the value of phi2'or U_underbar
+%points     scaler/vector/matrix of points we wish to calculate the value of phi2'or U_underbar
 %param      parameters from data
 %data       data we need from earlier codes
 %

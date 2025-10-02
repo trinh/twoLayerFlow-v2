@@ -1,12 +1,13 @@
+function fig = plotAnalyticContinuationU2(S, F)
 
-figure()
+fig = figure();
 tiledlayout(2,2)
 nexttile
-surf(real(S),imag(S),real(data.u2_con))
+surf(real(S),imag(S),real(F))
 nexttile
-surf(real(S),imag(S),imag(data.u2_con))
+surf(real(S),imag(S),imag(F))
 
 nexttile
-contourf(real(S),imag(S),real(data.u2_con))
+contourf(real(S),imag(S),real(F))
 nexttile
-contourf(real(S),imag(S),imag(data.u2_con))
+contourf(real(S),imag(S),imag(F))
